@@ -20,6 +20,7 @@
     
     /* Paths */
     "baseUrl": ".",
+    "types": ["vite/client"],
     "paths": {
       "@/*": ["./src/*"],
       "@shared/*": ["./src/shared/*"]
